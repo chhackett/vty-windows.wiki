@@ -51,3 +51,9 @@ Please consider this document very much a work in progress for now
 |todo
 
 |===
+
+Legend:
+
+* :red_circle: - feature not supported
+* :green_circle: - feature works
+* :grey_question: - untested/unknown
