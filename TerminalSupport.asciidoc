@@ -10,50 +10,50 @@ Please consider this document very much a work in progress for now
 
 |WindowTerminal
 |1.18
-|todo
-|todo
-|todo
-|todo
+|:green_circle:
+|:green_circle:
+|:green_circle:
+|:green_circle:
 
 |Alacritty
 |0.12.3
-|todo
-|todo
-|todo
-|todo
+|:green_circle:
+|:green_circle:
+|:red_circle:
+|:grey_question:
 
 |Wezterm
 |20230712-072601-f4abf8fd
-|todo
-|todo
-|todo
-|todo
+|:green_circle:
+|:green_circle:
+|:green_circle:
+|:green_circle:
 
 |MSYS
-|todo
-|todo
-|todo
-|todo
-|todo
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
 
 |Conemu
-|todo
-|todo
-|todo
-|todo
-|todo
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
 
 |Cmder
-|todo
-|todo
-|todo
-|todo
-|todo
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
+|:grey_question:
 
 |===
 
 Legend:
 
-* :red_circle: - feature not supported
 * :green_circle: - feature works
+* :red_circle: - feature does not work or not supported
 * :grey_question: - untested/unknown
