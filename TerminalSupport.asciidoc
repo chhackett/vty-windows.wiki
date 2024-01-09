@@ -14,7 +14,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:green_circle:
 |:green_circle:
-|:Supported
+|Supported
 
 |Alacritty
 |0.12.3
@@ -22,7 +22,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:red_circle:
 |:grey_question:
-|:Partial support
+|Partial support
 
 |Wezterm
 |20230712-072601-f4abf8fd
@@ -30,7 +30,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:green_circle:
 |:green_circle:
-|:Supported
+|Supported
 
 |MSYS
 |:grey_question:
@@ -38,7 +38,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
-|:Partial Support
+|Partial Support
 
 |Conemu
 |:grey_question:
@@ -46,7 +46,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
-|:Partial Support
+|Partial Support
 
 |Cmder
 |:grey_question:
@@ -54,7 +54,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
-|:Partial Support
+|Partial Support
 
 |mintty
 |:grey_question:
@@ -62,7 +62,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
-|:Startup fails on GetConsoleMode (does not support Win32 API)
+|Startup fails on GetConsoleMode (does not support Win32 API)
 
 |===
 
