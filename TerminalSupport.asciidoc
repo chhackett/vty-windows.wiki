@@ -6,7 +6,7 @@ Please consider this document very much a work in progress for now
 ====
 
 |===
-|Emulator |version |Attributes |Colors |Mouse |Cursor
+|Emulator |version |Attributes |Colors |Mouse |Cursor |Notes
 
 |WindowsTerminal
 |1.18
@@ -14,6 +14,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:green_circle:
 |:green_circle:
+|:Supported
 
 |Alacritty
 |0.12.3
@@ -21,6 +22,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:red_circle:
 |:grey_question:
+|:Partial support
 
 |Wezterm
 |20230712-072601-f4abf8fd
@@ -28,6 +30,7 @@ Please consider this document very much a work in progress for now
 |:green_circle:
 |:green_circle:
 |:green_circle:
+|:Supported
 
 |MSYS
 |:grey_question:
@@ -35,6 +38,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
+|:Partial Support
 
 |Conemu
 |:grey_question:
@@ -42,6 +46,7 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
+|:Partial Support
 
 |Cmder
 |:grey_question:
@@ -49,13 +54,15 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 |:grey_question:
+|:Partial Support
 
 |mintty
-|: Startup fails on GetConsoleMode (does not support Win32 API)
 |:grey_question:
 |:grey_question:
 |:grey_question:
 |:grey_question:
+|:grey_question:
+|:Startup fails on GetConsoleMode (does not support Win32 API)
 
 |===
 
