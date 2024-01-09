@@ -50,6 +50,9 @@ Please consider this document very much a work in progress for now
 |:grey_question:
 |:grey_question:
 
+|mintty
+|: Startup fails on GetConsoleMode (does not support Win32 API)
+
 |===
 
 Legend:
